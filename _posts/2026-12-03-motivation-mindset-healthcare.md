@@ -7,16 +7,75 @@ tags: [self-efficacy, motivation, growth-mindset, nursing-education, edpr-2111]
 author: Parthiv Varma Nandigam
 ---
 
+<style>
+.post-title-card {
+    max-width: 100%;
+    margin: 0 0 2rem 0;
+    padding: 1.5rem 1.75rem;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #1f4e78;
+    border-radius: 10px;
+    background-color: #f8fafc;
+}
+.post-title-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1f4e78;
+    margin-bottom: 0.45rem;
+}
+.post-title-heading {
+    margin: 0 0 0.6rem 0 !important;
+    font-size: 1.7rem !important;
+    line-height: 1.25 !important;
+    color: #0f172a;
+}
+.post-title-subtitle {
+    margin: 0 0 0.9rem 0;
+    font-size: 0.98rem;
+    line-height: 1.5;
+    color: #475569;
+}
+.post-title-meta {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+.figure-card {
+    max-width: 640px;
+    width: 100%;
+    margin: 1.75rem auto;
+    padding: 0.9rem;
+    box-sizing: border-box;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    overflow: hidden;
+}
+.figure-card picture,
+.figure-card img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 6px;
+}
+.figure-caption {
+    margin-top: 0.7rem;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    color: #4a5568;
+}
+</style>
+
 <div class="post-title-card">
     <div class="post-title-eyebrow">EDPR 2111 Final Project &bull; Educational Psychology</div>
     <h1 class="post-title-heading">Motivation and Mindset in Healthcare: How We Learn High-Stakes Skills Under Pressure</h1>
     <p class="post-title-subtitle">Connecting social cognitive theory, self-determination theory, and attribution and mindset frameworks to clinical skill acquisition under stress.</p>
     <div class="post-title-meta">
-        <span>By Parthiv Varma Nandigam</span>
-        <span>&bull;</span>
-        <span>December 3, 2026</span>
-        <span>&bull;</span>
-        <span>APA 7th Edition</span>
+        By Parthiv Varma Nandigam &bull; December 3, 2026 &bull; APA 7th Edition
     </div>
 </div>
 
@@ -39,8 +98,8 @@ Bandura (1997) identified four primary sources that construct and recalibrate se
 
 <div class="figure-card">
     <picture>
-        <source srcset="/notebooks/figure1_self_efficacy_sources.png" type="image/png">
-        <img class="figure-img" src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
+        <source srcset="../notebooks/figure1_self_efficacy_sources.png" type="image/png">
+        <img src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
     </picture>
     <div class="figure-caption">
         <strong>Figure 1.</strong>
@@ -80,8 +139,8 @@ This cognitive reframing directly alters physiological performance under stress.
 
 <div class="figure-card">
     <picture>
-        <source srcset="/notebooks/figure2_arousal_mindset_curve.png" type="image/png">
-        <img class="figure-img" src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
+        <source srcset="../notebooks/figure2_arousal_mindset_curve.png" type="image/png">
+        <img src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
     </picture>
     <div class="figure-caption">
         <strong>Figure 2.</strong>
