@@ -7,6 +7,19 @@ tags: [self-efficacy, motivation, growth-mindset, nursing-education, edpr-2111]
 author: Parthiv Varma Nandigam
 ---
 
+<div class="post-title-card">
+    <div class="post-title-eyebrow">EDPR 2111 Final Project &bull; Educational Psychology</div>
+    <h1 class="post-title-heading">Motivation and Mindset in Healthcare: How We Learn High-Stakes Skills Under Pressure</h1>
+    <p class="post-title-subtitle">Connecting social cognitive theory, self-determination theory, and attribution and mindset frameworks to clinical skill acquisition under stress.</p>
+    <div class="post-title-meta">
+        <span>By Parthiv Varma Nandigam</span>
+        <span>&bull;</span>
+        <span>December 3, 2026</span>
+        <span>&bull;</span>
+        <span>APA 7th Edition</span>
+    </div>
+</div>
+
 Imagine standing beside an operating room table or an intensive care bedside for the very first time. Monitors beep in steady rhythms, alarms occasionally chime, and an experienced clinician hands you a sterile instrument or asks you to verify a critical medication calculation while the clock ticks. Your heart rate climbs, your palms begin to sweat, and the textbook steps you memorized the night before suddenly feel miles away. Whether a student is learning to insert an intravenous catheter, interpret an electrocardiogram, or manage an airway during clinical shadowing, healthcare education demands rapid translation of declarative knowledge into high-stakes procedural execution.
 
 While traditional pre-health and nursing curricula rightly emphasize anatomy, pharmacology, and clinical protocols, the psychological mechanisms that allow learners to perform under acute stress receive far less formal attention. Educational psychology offers a rigorous framework for understanding why some trainees freeze under pressure while others convert anxiety into focused competence (Woolfolk, 2023). By connecting core textbook concepts—specifically **social cognitive theory**, **self-determination theory**, and **attribution and mindset frameworks**—to clinical training, both students and educators can build sustainable, resilient learning habits.
@@ -26,8 +39,8 @@ Bandura (1997) identified four primary sources that construct and recalibrate se
 
 <div class="figure-card">
     <picture>
-        <source srcset="/notebooks/figure1_self_efficacy_sources.png" type="image/png">
-        <img src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
+        <source srcset="/figures/figure1_self_efficacy_sources.png" type="image/png">
+        <img class="figure-img" src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
     </picture>
     <div class="figure-caption">
         <strong>Figure 1.</strong>
@@ -67,8 +80,8 @@ This cognitive reframing directly alters physiological performance under stress.
 
 <div class="figure-card">
     <picture>
-        <source srcset="/notebooks/figure2_arousal_mindset_curve.png" type="image/png">
-        <img src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
+        <source srcset="/figures/figure2_arousal_mindset_curve.png" type="image/png">
+        <img class="figure-img" src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
     </picture>
     <div class="figure-caption">
         <strong>Figure 2.</strong>
