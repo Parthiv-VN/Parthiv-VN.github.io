@@ -39,7 +39,7 @@ Bandura (1997) identified four primary sources that construct and recalibrate se
 
 <div class="figure-card">
     <picture>
-        <source srcset="/figures/figure1_self_efficacy_sources.png" type="image/png">
+        <source srcset="/notebooks/figure1_self_efficacy_sources.png" type="image/png">
         <img class="figure-img" src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
     </picture>
     <div class="figure-caption">
@@ -80,7 +80,7 @@ This cognitive reframing directly alters physiological performance under stress.
 
 <div class="figure-card">
     <picture>
-        <source srcset="/figures/figure2_arousal_mindset_curve.png" type="image/png">
+        <source srcset="/notebooks/figure2_arousal_mindset_curve.png" type="image/png">
         <img class="figure-img" src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
     </picture>
     <div class="figure-caption">
