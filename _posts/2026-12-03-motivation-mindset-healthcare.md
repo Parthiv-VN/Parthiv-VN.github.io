@@ -98,16 +98,12 @@ Bandura (1997) identified four primary sources that construct and recalibrate se
 
 <div class="figure-card">
     <picture>
-        <source srcset="../notebooks/figure1_self_efficacy_sources.png" type="image/png">
-        <img src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
+        <source srcset="/notebooks/figure1_self_efficacy_sources.png" type="image/png">
+        <img src="/notebooks/figure1_self_efficacy_sources.png" alt="Bandura's Four Sources of Self-Efficacy in Clinical Skill Acquisition">
     </picture>
     <div class="figure-caption">
-        <strong>Figure 1.</strong>
-        Relative contribution of Bandura’s (1997) four informational
-        sources to task-specific clinical self-efficacy. The horizontal
-        axis represents a conceptual composite index adapted from
-        educational and clinical simulation literature (Artino, 2012;
-        Woolfolk, 2023).
+        <strong>Figure 1 — Bandura’s Four Sources of Clinical Self-Efficacy.</strong>
+        Relative influence of mastery experiences, vicarious observation, verbal persuasion, and physiological/affective states on task-specific clinical self-efficacy (adapted from Bandura, 1997; Artino, 2012; Woolfolk, 2023).
     </div>
 </div>
 
@@ -139,17 +135,12 @@ This cognitive reframing directly alters physiological performance under stress.
 
 <div class="figure-card">
     <picture>
-        <source srcset="../notebooks/figure2_arousal_mindset_curve.png" type="image/png">
-        <img src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
+        <source srcset="/notebooks/figure2_arousal_mindset_curve.png" type="image/png">
+        <img src="/notebooks/figure2_arousal_mindset_curve.png" alt="Yerkes-Dodson Arousal Curve Moderated by Self-Efficacy and Mindset">
     </picture>
     <div class="figure-caption">
-        <strong>Figure 2.</strong>
-        Interaction of physiological arousal, self-efficacy, and
-        mindset on procedural performance accuracy. Adapting the
-        Yerkes-Dodson arousal framework (Yerkes &amp; Dodson, 1908)
-        with challenge/threat appraisal concepts (Bandura, 1997; Dweck,
-        2006), learners with higher self-efficacy and a growth mindset
-        sustain peak accuracy across higher-pressure clinical zones.
+        <strong>Figure 2 — Physiological Arousal, Self-Efficacy, and Procedural Accuracy.</strong>
+        Comparison of procedural performance accuracy across arousal levels for learners with high self-efficacy and a growth mindset versus low self-efficacy and a fixed mindset (adapted from Yerkes &amp; Dodson, 1908; Bandura, 1997; Dweck, 2006).
     </div>
 </div>
 
