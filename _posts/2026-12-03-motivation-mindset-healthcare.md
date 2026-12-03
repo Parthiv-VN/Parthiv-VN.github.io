@@ -24,12 +24,20 @@ Bandura (1997) identified four primary sources that construct and recalibrate se
 3. **Verbal Persuasion:** Specific, constructive feedback from clinical preceptors and instructors reinforces capability. General praise ("Good job") does little to build self-efficacy, whereas targeted coaching ("Your sterile field setup was exact; next time, anchor the vein slightly lower before advancing") gives the learner actionable control.
 4. **Physiological and Affective States:** Learners continuously interpret bodily signals—such as tachycardia, muscle tension, or trembling hands—as indicators of vulnerability or readiness (Ormrod et al., 2023). Students with low self-efficacy interpret sympathetic nervous system arousal as proof of impending failure, whereas high-efficacy learners reframe that same adrenaline surge as focused energy.
 
-**Figure 1**  
-*Relative Contribution of Bandura’s Four Sources to Task-Specific Clinical Self-Efficacy*
-
-![Bandura's Four Sources of Self-Efficacy](../notebooks/figure1_self_efficacy_sources.png)
-
-*Note.* Conceptual synthesis illustrating the hierarchical influence of Bandura’s (1997) four informational sources on procedural self-efficacy during clinical skills training (adapted from Artino, 2012; Woolfolk, 2023).
+<div class="figure-card">
+    <picture>
+        <source srcset="../notebooks/figure1_self_efficacy_sources.png" type="image/png">
+        <img src="../notebooks/figure1_self_efficacy_sources.png" alt="Horizontal bar chart showing the relative influence of Bandura's four sources of self-efficacy on clinical skill acquisition" loading="lazy">
+    </picture>
+    <div class="figure-caption">
+        <strong>Figure 1.</strong>
+        Relative contribution of Bandura’s (1997) four informational
+        sources to task-specific clinical self-efficacy. The horizontal
+        axis represents a conceptual composite index adapted from
+        educational and clinical simulation literature (Artino, 2012;
+        Woolfolk, 2023).
+    </div>
+</div>
 
 ---
 
@@ -57,12 +65,21 @@ A student operating from a **fixed mindset** attributes a procedural error to in
 
 This cognitive reframing directly alters physiological performance under stress. As illustrated by the **Yerkes-Dodson law** (Yerkes & Dodson, 1908), moderate arousal sharpens attention, whereas excessive anxiety triggers cognitive overload and sharp declines in complex motor execution (Ormrod et al., 2023).
 
-**Figure 2**  
-*Interaction of Physiological Arousal, Self-Efficacy, and Mindset on Procedural Accuracy*
-
-![Yerkes-Dodson Arousal Curve Moderated by Mindset](../notebooks/figure2_arousal_mindset_curve.png)
-
-*Note.* Theoretical model adapting the Yerkes-Dodson arousal-performance curve (Yerkes & Dodson, 1908) with cognitive appraisal frameworks from Bandura (1997) and Dweck (2006). High self-efficacy and a growth mindset shift optimal performance rightward into high-stakes clinical environments.
+<div class="figure-card">
+    <picture>
+        <source srcset="../notebooks/figure2_arousal_mindset_curve.png" type="image/png">
+        <img src="../notebooks/figure2_arousal_mindset_curve.png" alt="Line graph comparing procedural performance accuracy across arousal levels for high self-efficacy with a growth mindset versus low self-efficacy with a fixed mindset" loading="lazy">
+    </picture>
+    <div class="figure-caption">
+        <strong>Figure 2.</strong>
+        Interaction of physiological arousal, self-efficacy, and
+        mindset on procedural performance accuracy. Adapting the
+        Yerkes-Dodson arousal framework (Yerkes &amp; Dodson, 1908)
+        with challenge/threat appraisal concepts (Bandura, 1997; Dweck,
+        2006), learners with higher self-efficacy and a growth mindset
+        sustain peak accuracy across higher-pressure clinical zones.
+    </div>
+</div>
 
 ---
 
